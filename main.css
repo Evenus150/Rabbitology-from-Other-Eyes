@@ -6,6 +6,14 @@ color: rgb(255, 255, 255);
 background-image: url('backgrounds/floral-pattern_mainPage.avif');
 padding: 10px;
 margin: 10px;
+/* White Flower 50 - https://www.cursors-4u.com/cursor/white-flower-50 */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/white-flower-50-0a8cf7fd-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+}
+.ep {
+    display: flex;
 }
 .bubble {
     color: rgb(99, 85, 16);
@@ -13,11 +21,13 @@ margin: 10px;
     background-color: rgb(255, 254, 227);
     padding: 10px;
     margin: 10px;
+    display: flex;
+    flex-direction: column;
     
 }
 #livingGhost {
     color: rgb(88, 67, 5);
-    border: 10px groove rgb(88, 67, 5);
+    border: 10px solid rgb(88, 67, 5);
     border-radius: 25px;
     background-color: rgb(248, 239, 181);
     padding: 10px;
@@ -25,15 +35,15 @@ margin: 10px;
 }
 #livingGhostRising {
     color: rgb(248, 239, 181);
-    border: 10px groove rgb(248, 239, 181);
+    border: 10px solid rgb(248, 239, 181);
     border-radius: 25px;
     background-color: rgb(58, 32, 2);
     padding: 10px;
     margin: 10px;
 }
 #phthalo {
-    color: rgb(214, 187, 14);
-    border: 10px groove rgb(214, 187, 14);
+    color: rgb(225, 203, 60);
+    border: 10px solid rgb(214, 187, 14);
     border-radius: 25px;
     background-color: rgb(5, 44, 29);
     padding: 10px;

@@ -1,0 +1,24 @@
+
+html {
+font-family: Georgia, 'Times New Roman', Times, serif;
+text-align: center;
+background-color: rgb(176, 170, 131);
+color: rgb(255, 255, 255);
+background-image: url('backgrounds/ohdeer.webp');
+padding: 10px;
+margin: 10px;
+/* White Flower 50 - https://www.cursors-4u.com/cursor/white-flower-50 */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/white-flower-50-0a8cf7fd-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+}
+.bubble {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 254, 227);
+    color: rgb(59, 99, 16);
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+}
