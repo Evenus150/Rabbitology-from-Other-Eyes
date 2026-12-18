@@ -6,12 +6,14 @@ color: rgb(255, 255, 255);
 background-image: url('backgrounds/floral-pattern_mainPage.avif');
 padding: 10px;
 margin: 10px;
+}
+
 /* White Flower 50 - https://www.cursors-4u.com/cursor/white-flower-50 */
-* {
+html, body, * {
   cursor: url('https://cdn.cursors-4u.net/previews/white-flower-50-0a8cf7fd-32.webp') 32 32, auto !important;
 }
 /* End www.Cursors-4U.com Code */
-}
+
 .ep {
     display: flex;
 }

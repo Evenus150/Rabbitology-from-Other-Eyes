@@ -7,12 +7,25 @@ color: rgb(255, 255, 255);
 background-image: url('backgrounds/ohdeer.webp');
 padding: 10px;
 margin: 10px;
-/* White Flower 50 - https://www.cursors-4u.com/cursor/white-flower-50 */
-* {
-  cursor: url('https://cdn.cursors-4u.net/previews/white-flower-50-0a8cf7fd-32.webp') 32 32, auto !important;
+}
+
+/* Branch - https://www.cursors-4u.com/cursor/nat4-11 */
+html, body, * {
+  cursor: url('https://cdn.cursors-4u.net/previews/branch-edb2a848-32.webp') 32 38, auto !important;
 }
 /* End www.Cursors-4U.com Code */
+
+a, a:link, a:visited, a:hover, a:active {
+    color: rgb(59, 99, 16);
+    text-decoration: underline;
 }
+
+/* Sprouting Leaves - https://www.cursors-4u.com/cursor/nat39 */
+a:hover, a:active {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/sprouting-leaves-2999e9e5-css.webp') 0 6, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
 .bubble {
     display: flex;
     flex-direction: column;
