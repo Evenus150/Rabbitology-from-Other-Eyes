@@ -1,0 +1,47 @@
+
+html {
+font-family: Georgia, 'Times New Roman', Times, serif;
+text-align: center;
+background-color: rgb(176, 170, 131);
+color: rgb(255, 254, 227);
+background-image: url('backgrounds/livingghostdarktree.webp');
+background-size: cover;
+padding: 10px;
+margin: 10px;
+width: 500px;
+align-items: center;
+text-align: center;
+}
+
+/* Branch - https://www.cursors-4u.com/cursor/nat4-11 */
+html, body, * {
+  cursor: url('https://cdn.cursors-4u.net/previews/branch-edb2a848-32.webp') 32 38, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
+a, a:link, a:visited, a:hover, a:active {
+    color: rgb(255, 254, 227);
+    text-decoration: underline;
+}
+
+/* Sprouting Leaves - https://www.cursors-4u.com/cursor/nat39 */
+a:hover, a:active {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/sprouting-leaves-2999e9e5-css.webp') 0 6, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
+.bubble {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(59, 44, 10);
+    color: rgb(255, 254, 227);
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid rgb(255, 254, 227);
+}
+.parent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

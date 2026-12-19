@@ -7,6 +7,9 @@ color: rgb(255, 255, 255);
 background-image: url('backgrounds/ohdeer.webp');
 padding: 10px;
 margin: 10px;
+width: 500px;
+align-items: center;
+text-align: center;
 }
 
 /* Branch - https://www.cursors-4u.com/cursor/nat4-11 */
@@ -34,4 +37,9 @@ a:hover, a:active {
     border-radius: 25px;
     padding: 10px;
     margin: 10px;
+}
+.parent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
