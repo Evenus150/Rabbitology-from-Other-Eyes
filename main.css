@@ -1,13 +1,32 @@
-html {
-font-family: Georgia, 'Times New Roman', Times, serif;
-text-align: center;
-background-color: rgb(176, 170, 131);
-color: rgb(255, 255, 255);
-background-image: url('backgrounds/floral-pattern_mainPage.avif');
-padding: 10px;
-margin: 10px;
+* {
+    box-sizing: border-box;
 }
-
+header {
+    background-color: #022a08;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+html {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: rgb(176, 170, 131);
+    color: rgb(255, 255, 255);
+    background-image: url('backgrounds/floral-pattern_mainPage.avif');
+    padding: 10px;
+    margin: 10px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+h1 {
+    font-family: 'Goudy Bookletter 1911', serif;
+    font-size: 2.5em;
+    margin: 0;
+}
 /* White Flower 50 - https://www.cursors-4u.com/cursor/white-flower-50 */
 html, body, * {
   cursor: url('https://cdn.cursors-4u.net/previews/white-flower-50-0a8cf7fd-32.webp') 32 32, auto !important;
@@ -16,16 +35,49 @@ html, body, * {
 
 .ep {
     display: flex;
+    flex-direction: column;
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: left;
+}
+
 .bubble {
     color: rgb(99, 85, 16);
     border-radius: 25px;
     background-color: rgb(255, 254, 227);
     padding: 10px;
     margin: 10px;
-    display: flex;
-    flex-direction: column;
     
+}
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #1f4d28c8;
+    color: #ffffff;
+    border-right: 4px solid rgb(88, 67, 5);
+    padding: 24px 14px;
+    text-align: left;
+}
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: rgb(225, 214, 161);
+    font-weight: bold;
+    text-decoration: underline;
+    border-radius: 10px;
+    width:fit-content
+}
+aside a:hover {
+    background-color: rgb(88, 67, 5);
+    color: rgb(96, 141, 82);
 }
 #livingGhost {
     color: rgb(88, 67, 5);
@@ -50,4 +102,13 @@ html, body, * {
     background-color: rgb(5, 44, 29);
     padding: 10px;
     margin: 10px;
+}
+footer {
+    background-color: #022a08;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    width: 300px;
+    margin: 0 auto;
+    align: center;
 }
