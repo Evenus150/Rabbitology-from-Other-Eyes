@@ -8,22 +8,22 @@ header {
     text-align: center;
 }
 html {
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family:'Times New Roman', Times, serif;
     text-align: center;
     background-color: rgb(176, 170, 131);
     color: rgb(255, 255, 255);
     background-image: url('backgrounds/floral-pattern_mainPage.avif');
     padding: 10px;
     margin: 10px;
+    padding-left: 160px;
 }
 .container {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
 }
 h1 {
-    font-family: 'Goudy Bookletter 1911', serif;
     font-size: 2.5em;
     margin: 0;
 }
@@ -35,7 +35,10 @@ html, body, * {
 
 .ep {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    margin: 10px auto;
+    right: 0;
+    flex-wrap: wrap;
 }
 
 body {
@@ -50,7 +53,9 @@ body {
     border-radius: 25px;
     background-color: rgb(255, 254, 227);
     padding: 10px;
-    margin: 10px;
+    max-width: 700px;
+    margin: 10px auto;
+
     
 }
 aside {
@@ -86,6 +91,8 @@ aside a:hover {
     background-color: rgb(248, 239, 181);
     padding: 10px;
     margin: 10px;
+    align-self: center;
+    
 }
 #livingGhostRising {
     color: rgb(248, 239, 181);
@@ -110,5 +117,5 @@ footer {
     text-align: center;
     width: 300px;
     margin: 0 auto;
-    align: center;
+    text-align: center;
 }

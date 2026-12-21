@@ -1,0 +1,37 @@
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #1f4d28c8;
+    color: #ffffff;
+    border-right: 4px solid rgb(88, 67, 5);
+    padding: 24px 14px;
+    text-align: left;
+}
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: rgb(225, 214, 161);
+    font-weight: bold;
+    text-decoration: underline;
+    border-radius: 10px;
+    width:fit-content
+}
+aside a:hover {
+    background-color: rgb(88, 67, 5);
+    color: rgb(96, 141, 82);
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family:'Times New Roman', Times, serif;
+    background-color: rgb(250, 255, 198);
+    color: rgb(15, 79, 24);
+    margin: 0;
+    padding: 0;
+    padding-left: 160px;
+}
