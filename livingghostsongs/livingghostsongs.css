@@ -30,8 +30,41 @@ aside a:hover {
 body {
     font-family:'Times New Roman', Times, serif;
     background-color: rgb(250, 255, 198);
-    color: rgb(15, 79, 24);
+    color: rgb(38, 54,30);
     margin: 0;
     padding: 0;
     padding-left: 160px;
 }
+.images {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 900px;
+    gap: 0;
+    margin: 20px auto;
+    background-color: rgb(38, 54, 40);
+    border-radius: 25px;
+    padding: 32px;
+}
+.images img {
+    position: relative;
+    max-width: 100%;
+    height: auto;
+    margin: -8px;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 35%);
+}
+.images img:nth-child(odd) {
+    transform: rotate(-6deg);
+}
+.images img:nth-child(even) {
+    transform: rotate(6deg);
+}
+.images img:hover {
+    z-index: 1;
+    transform: scale(1.05) rotate(0);
+}
+.
