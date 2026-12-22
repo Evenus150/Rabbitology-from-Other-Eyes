@@ -42,9 +42,11 @@ body {
     margin: 0;
     width:fit-content;
     text-align: center;
+    align-items: center;
     margin:auto;
     padding:10px;
     border-radius: 10px;
+
 }
 .bubble a {
     color:rgb(250, 255, 198);
@@ -96,6 +98,8 @@ body h1 {
     z-index: 2;
     position:absolute;
     bottom: 100%;
+    border-width: 5x;
+    border: #000000;
 }
 .img {
 display:inline-block;
