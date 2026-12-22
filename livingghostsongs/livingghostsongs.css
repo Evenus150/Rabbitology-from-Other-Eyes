@@ -75,10 +75,10 @@ body h1 {
     border-radius: 6px;
     box-shadow: 0 4px 12px rgb(0 0 0 / 35%);
 }
-.images .knife:nth-child(odd) img {
+.images .img:nth-child(odd) img {
     transform: rotate(-6deg);
 }
-.images .knife:nth-child(even) img {
+.images .img:nth-child(even) img {
     transform: rotate(6deg);
 }
 .images img:hover {
@@ -94,15 +94,18 @@ body h1 {
     border-radius: 10px;
     font-size: small;
     z-index: 2;
+    position:absolute;
+    bottom: 100%;
 }
-.knife {
-display:flex;
+.img {
+display:inline-block;
 position: relative;
 }
 
-.knife .info {
+.img .info {
     display: none;
 }
-.knife:hover .info {
+.img:hover .info {
     display: block;
+    width: 100%;
 }
