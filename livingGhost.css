@@ -18,16 +18,18 @@ html, body, * {
 }
 /* End www.Cursors-4U.com Code */
 
-a, a:link, a:visited, a:hover, a:active {
-    color: rgb(59, 99, 16);
-    text-decoration: underline;
-}
-
 /* Sprouting Leaves - https://www.cursors-4u.com/cursor/nat39 */
 a:hover, a:active {
   cursor: url('https://cdn.cursors-4u.net/css-previews/sprouting-leaves-2999e9e5-css.webp') 0 6, auto !important;
 }
 /* End www.Cursors-4U.com Code */
+
+a, a:link, a:visited, a:hover, a:active {
+    color: rgb(59, 99, 16);
+    text-decoration: underline;
+}
+
+
 
 .bubble {
     display: flex;

@@ -1,0 +1,125 @@
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #1f4d28c8;
+    color: #ffffff;
+    border-right: 4px solid rgb(88, 67, 5);
+    padding: 24px 14px;
+    text-align: left;
+}
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: rgb(225, 214, 161);
+    font-weight: bold;
+    text-decoration: underline;
+    border-radius: 10px;
+    width:fit-content
+}
+aside a:hover {
+    background-color: rgb(88, 67, 5);
+    color: rgb(96, 141, 82);
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    padding-left: 160px;
+}
+.bubble {
+    font-family:'Times New Roman', Times, serif;
+    background-color: rgb(38, 54, 30);
+    color: rgb(250, 255, 198);
+    margin: 0;
+    width:fit-content;
+    text-align: center;
+    align-items: center;
+    margin:auto;
+    padding:10px;
+    border-radius: 10px;
+
+}
+.bubble a {
+    color:rgb(250, 255, 198);
+}
+
+body h1 {
+    text-align: center;
+}
+.images {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 900px;
+    gap: 0;
+    margin: 20px auto;
+    background-color: rgb(38, 54, 40);
+    border-radius: 25px;
+    padding: 32px;
+}
+.images img {
+    position: relative;
+    max-width: 100%;
+    height: auto;
+    margin: -8px;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 35%);
+}
+.images .img:nth-child(odd) img {
+    transform: rotate(-6deg);
+}
+.images .img:nth-child(even) img {
+    transform: rotate(6deg);
+}
+.images .img:hover img {
+    z-index: 1;
+    transform: scale(1.05) rotate(0);
+}
+.info {
+    background-color: #ffffff;
+    color: rgb(3, 41, 15);
+    width: fit-content;
+    height:fit-content;
+    padding: 2px 10px 2px 10px;
+    border-radius: 10px;
+    font-size: small;
+    z-index: 2;
+    position:absolute;
+    bottom: 100%;
+    border-width: 5x;
+    border: #000000;
+}
+.img {
+display:inline-block;
+position: relative;
+}
+
+.img .info {
+    display: none;
+}
+.img:hover .info {
+    display: block;
+    width: 100%;
+}
+
+/* Branch - https://www.cursors-4u.com/cursor/nat4-11 */
+html, body, * {
+  cursor: url('https://cdn.cursors-4u.net/previews/branch-edb2a848-32.webp') 32 38, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
+/* Sprouting Leaves - https://www.cursors-4u.com/cursor/nat39 */
+a:hover, a:active, img:hover {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/sprouting-leaves-2999e9e5-css.webp') 0 6, auto !important;
+}
+/* End www.Cursors-4U.com Code */

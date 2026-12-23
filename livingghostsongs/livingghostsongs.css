@@ -111,3 +111,15 @@ position: relative;
     display: block;
     width: 100%;
 }
+
+/* Branch - https://www.cursors-4u.com/cursor/nat4-11 */
+html, body, * {
+  cursor: url('https://cdn.cursors-4u.net/previews/branch-edb2a848-32.webp') 32 38, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
+/* Sprouting Leaves - https://www.cursors-4u.com/cursor/nat39 */
+a:hover, a:active, img:hover {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/sprouting-leaves-2999e9e5-css.webp') 0 6, auto !important;
+}
+/* End www.Cursors-4U.com Code */
