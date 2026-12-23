@@ -29,8 +29,6 @@ aside a:hover {
 }
 body {
     font-family:'Times New Roman', Times, serif;
-    background-color: rgb(250, 255, 198);
-    color: rgb(38, 54,30);
     margin: 0;
     padding: 0;
     padding-left: 160px;
@@ -83,7 +81,7 @@ body h1 {
 .images .img:nth-child(even) img {
     transform: rotate(6deg);
 }
-.images img:hover {
+.images .img:hover img {
     z-index: 1;
     transform: scale(1.05) rotate(0);
 }
