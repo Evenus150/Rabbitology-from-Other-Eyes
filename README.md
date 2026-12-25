@@ -5,4 +5,4 @@ My goal was to make a place where i can just do stuff relating to her songs. thi
 
 you can test it out here: https://evenus150.github.io/Rabbitology-from-Other-Eyes/
 
-you can navigate to different pages. each song page has interactable collages that i think fit the vibe of the song
+you can navigate to different pages. each song page has interactable collages that i think fit the vibe of the song. to get to the song pages you must click on the ep covers.
