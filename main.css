@@ -113,6 +113,20 @@ aside a:hover {
     margin: 10px;
     width: 200px;
 }
+
+#singles {
+    color: rgb(146, 146, 146);
+    border: 10px solid rgb(209, 209, 209);
+    border-radius: 25px;
+    background-color: rgb(43, 39, 37);
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    text-decoration: underline;
+
+#singles, a {
+color: rgb(146, 146, 146);
+}
 footer {
     background-color: #022a08;
     border-radius: 10px;
