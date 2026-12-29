@@ -122,7 +122,11 @@ aside a:hover {
     padding: 10px;
     margin: 10px;
     width: 200px;
+    min-height: auto;
+    height: 100px;
     text-decoration: underline;
+    justify-content: center;
+}
 
 #singles, a {
 color: rgb(146, 146, 146);

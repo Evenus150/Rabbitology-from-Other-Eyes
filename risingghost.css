@@ -1,5 +1,5 @@
 
-html {
+body {
 font-family: Georgia, 'Times New Roman', Times, serif;
 text-align: center;
 background-color: rgb(176, 170, 131);
@@ -11,6 +11,8 @@ margin: 10px;
 width: 500px;
 align-items: center;
 text-align: center;
+justify-content: center;
+justify-self: center;
 }
 
 /* Branch - https://www.cursors-4u.com/cursor/nat4-11 */
