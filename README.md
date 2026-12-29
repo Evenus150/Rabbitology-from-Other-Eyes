@@ -7,7 +7,7 @@ you can test it out here: https://evenus150.github.io/Rabbitology-from-Other-Eye
 just open this demo link and it should work
 
 how to use:
-On the main page, you can view text on the goal of the site then click on 3 EPs and singles. To enter the ep pages, you must click on the ep cover art. In each ep/single page there is some info about the ep and a side bar with all the songs in that category. Click each link to access that song. Each song page has interactable collages that i think fit the vibe of the song Quotes and other media will be added in the future. Hover on each image in the collage the find out why I chose it.
+On the main page, you can view text on the goal of the site then click on 3 EPs and singles. To enter the ep pages, you must click on the ep cover art. In each ep/single page there is some info about the ep and a side bar with all the songs in that category. Click each link to access that song. Each song page has interactable collages that i think fit the vibe of the song. Quotes and other media will be added in the future. Hover on each image in the collage the find out why I chose it.
 In the main page you can also click on the side bar to view my personal tier list on all released Rabbitology songs. I also wrote a bit about each song. The goal of this page is to convince the reader to listen to these songs and give options on what a new listener can start out with.
 
 screenshot of the site in action!
